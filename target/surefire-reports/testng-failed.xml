@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="Barath.SeleniumFramwork.Abstract.Listeners"/>
+  </listeners>
+  <test parallel="tests" name="Test submit order(failed)">
+    <classes>
+      <class name="Barath.SeleniumFramework.ErrorValidation">
+        <methods>
+          <include name="lauchApplication"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- Barath.SeleniumFramework.ErrorValidation -->
+      <class name="Barath.SeleniumFramework.StandAloneTest">
+        <methods>
+          <include name="lauchApplication"/>
+          <include name="orderHistory"/>
+          <include name="submitOrder" invocation-numbers="1"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- Barath.SeleniumFramework.StandAloneTest -->
+    </classes>
+  </test> <!-- Test submit order(failed) -->
+</suite> <!-- Failed suite [Suite] -->

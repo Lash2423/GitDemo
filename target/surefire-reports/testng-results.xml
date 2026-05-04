@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="4" passed="2" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-30T12:30:53Z" name="Suite" finished-at="2026-04-30T12:31:50Z" duration-ms="57258">
+    <groups>
+      <group name="Purchase">
+        <method signature="StandAloneTest.submitOrder(java.util.HashMap)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" name="submitOrder" class="Barath.SeleniumFramework.StandAloneTest"/>
+      </group> <!-- Purchase -->
+      <group name="ErrorHandleing">
+        <method signature="ErrorValidation.loginError()[pri:0, instance:Barath.SeleniumFramework.ErrorValidation@1c481ff2]" name="loginError" class="Barath.SeleniumFramework.ErrorValidation"/>
+      </group> <!-- ErrorHandleing -->
+    </groups>
+    <test started-at="2026-04-30T12:30:53Z" name="Test error validation" finished-at="2026-04-30T12:30:57Z" duration-ms="4962">
+      <class name="Barath.SeleniumFramework.ErrorValidation">
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:Barath.SeleniumFramework.ErrorValidation@1c481ff2]" started-at="2026-04-30T18:00:53Z" name="lauchApplication" finished-at="2026-04-30T18:00:57Z" duration-ms="4484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchApplication -->
+        <test-method signature="loginError()[pri:0, instance:Barath.SeleniumFramework.ErrorValidation@1c481ff2]" started-at="2026-04-30T18:00:57Z" name="loginError" finished-at="2026-04-30T18:00:57Z" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Barath.SeleniumFramework.ErrorValidation@1c481ff2]" started-at="2026-04-30T18:00:57Z" name="closeBrowser" finished-at="2026-04-30T18:00:57Z" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- Barath.SeleniumFramework.ErrorValidation -->
+    </test> <!-- Test error validation -->
+    <test started-at="2026-04-30T12:30:53Z" name="Test submit order" finished-at="2026-04-30T12:31:50Z" duration-ms="57258">
+      <class name="Barath.SeleniumFramework.StandAloneTest">
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:00:53Z" name="lauchApplication" finished-at="2026-04-30T18:00:56Z" duration-ms="3904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:00:56Z" name="submitOrder" data-provider="getData" finished-at="2026-04-30T18:01:11Z" duration-ms="14582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test@123, email=barathtest77@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:01:11Z" name="closeBrowser" finished-at="2026-04-30T18:01:11Z" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:01:11Z" name="lauchApplication" finished-at="2026-04-30T18:01:26Z" duration-ms="14444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:01:26Z" name="submitOrder" data-provider="getData" finished-at="2026-04-30T18:01:49Z" duration-ms="23724" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Iamking@000, email=anshika@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:94)
+	at org.testng.Assert.failNotEquals(Assert.java:496)
+	at org.testng.Assert.assertTrue(Assert.java:42)
+	at org.testng.Assert.assertTrue(Assert.java:52)
+	at Barath.SeleniumFramework.StandAloneTest.submitOrder(StandAloneTest.java:43)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:85)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:639)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:816)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1124)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:108)
+	at org.testng.TestRunner.privateRun(TestRunner.java:774)
+	at org.testng.TestRunner.run(TestRunner.java:624)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:359)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:39)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:393)
+	at org.testng.internal.thread.ThreadUtil$2.call(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:01:50Z" name="closeBrowser" finished-at="2026-04-30T18:01:50Z" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="orderHistory(java.lang.String)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019]" started-at="2026-04-30T18:01:50Z" name="orderHistory" finished-at="2026-04-30T18:01:50Z" depends-on-methods="Barath.SeleniumFramework.StandAloneTest.submitOrder" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method StandAloneTest.orderHistory(java.lang.String)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method StandAloneTest.orderHistory(java.lang.String)[pri:0, instance:Barath.SeleniumFramework.StandAloneTest@539d019] depends on not successfully finished methods
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1033)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:108)
+	at org.testng.TestRunner.privateRun(TestRunner.java:774)
+	at org.testng.TestRunner.run(TestRunner.java:624)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:359)
+	at org.testng.SuiteRunner.access$000(SuiteRunner.java:39)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:393)
+	at org.testng.internal.thread.ThreadUtil$2.call(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistory -->
+      </class> <!-- Barath.SeleniumFramework.StandAloneTest -->
+    </test> <!-- Test submit order -->
+  </suite> <!-- Suite -->
+</testng-results>
